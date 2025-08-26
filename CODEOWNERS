@@ -1,0 +1,4 @@
+# Code owners for different parts of the repo
+/frontend/ @itogo-frontend-team
+/backend/ @itogo-backend-team
+/.github/ @itogo-ops

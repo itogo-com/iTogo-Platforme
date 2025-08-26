@@ -1,0 +1,14 @@
+name: Deploy (placeholder)
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Notify
+        run: echo "Deployment step placeholder. Configure this job to deploy to your hosting provider (Render, Railway, Vercel, etc.) using secrets."
